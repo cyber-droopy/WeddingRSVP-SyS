@@ -1,24 +1,68 @@
-import logo from 'Media/Photos/';
-    <nav classname="nav">
-        <section classname="nav-main">
-          <button
-          className="menu-toggle"
-          onClick={() => setIsOpen((s) => !s)}
-          aria-label="Toggle Menu"
-         >
-          <i className={`bi ${isOpen ? "bi-x-lg" : "bi-list"}`}></i>
-         </button>
+document.body.insertAdjacentHTML("afterbegin", `
+  <nav class="nav">
+    <section class="logo">
+      <a href="Home.HTML"><img src="./Media/Icons/iconmain.svg" alt="A&R"></a>
+    </section>
 
-         <a
-          to="Home.HTML"
-          onClick={() => {
+    <button type="button" class="menu-toggle" aria-label="Maak kieslys oop" aria-expanded="false" aria-controls="nav-links">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <section class="links" id="nav-links">
+      <a href="Home.HTML" class="nav-link">TUIS</a>
+      <a href="VENUE.html" class="nav-link">LOKAAL</a>
+      <a href="Contact.HTML" class="nav-link">BESONDERHEDE</a>
+      <a href="FAQ.HTML" class="nav-link">VRAE</a>
+      <a href="RSVP.HTML" class="rsvp-link">RSVP</a>
+    </section>
+  </nav>
+`);
+
+const nav = document.querySelector(".nav");
+const menuToggle = nav.querySelector(".menu-toggle");
+const mobileQuery = window.matchMedia("(max-width: 768px)");
+
+function setMenu(open) {
+    nav.classList.toggle("open", open);
+    document.documentElement.classList.toggle("menu-open", open);
+    menuToggle.setAttribute("aria-expanded", String(open));
+    menuToggle.setAttribute("aria-label", open ? "Maak kieslys toe" : "Maak kieslys oop");
+}
+
+menuToggle.addEventListener("click", () => {
+    setMenu(!nav.classList.contains("open"));
+});
+
+nav.querySelectorAll("a").forEach(link => {
+    link.addEventListener("click", event => {
+        setMenu(false);
+        if (link.pathname === window.location.pathname) {
+            event.preventDefault();
             window.scrollTo({ top: 0, behavior: "smooth" });
-            setIsOpen(false);
-            setDropdownOpen(false);
-          }}
-          className="logo-link"
-         >
-            A&R
-         </a>
-        </section>
-    </nav>
+        }
+    });
+});
+
+document.addEventListener("keydown", event => {
+    if (event.key === "Escape" && nav.classList.contains("open")) {
+        setMenu(false);
+        menuToggle.focus();
+    }
+});
+
+document.addEventListener("click", event => {
+    if (!nav.contains(event.target)) {
+        setMenu(false);
+    }
+});
+
+mobileQuery.addEventListener("change", () => setMenu(false));
+
+nav.querySelectorAll(".links a").forEach(link => {
+    if (link.pathname.toLowerCase() === window.location.pathname.toLowerCase()) {
+        link.classList.add("active");
+        link.setAttribute("aria-current", "page");
+    }
+});
