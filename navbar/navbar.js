@@ -19,7 +19,7 @@ document.body.insertAdjacentHTML("afterbegin", `
     </section>
   </nav>
 `);
-
+/*JS*/
 const nav = document.querySelector(".nav");
 const menuToggle = nav.querySelector(".menu-toggle");
 const mobileQuery = window.matchMedia("(max-width: 768px)");
