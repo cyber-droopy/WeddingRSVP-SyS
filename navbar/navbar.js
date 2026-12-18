@@ -1,7 +1,7 @@
 document.body.insertAdjacentHTML("afterbegin", `
   <nav class="nav">
     <section class="logo">
-      <a href="Home.HTML"><img src="./Media/Icons/iconmain.svg" alt="A&R"></a>
+      <a href="Home.HTML"><img src="../Media/Icons/iconmain.svg" alt="A&R"></a>
     </section>
 
     <button type="button" class="menu-toggle" aria-label="Maak kieslys oop" aria-expanded="false" aria-controls="nav-links">
