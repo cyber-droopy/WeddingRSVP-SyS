@@ -1,5 +1,15 @@
 @import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap");
 
+:root{
+    --ink:#181a25;
+    --blue:#193764;       
+    --sapphire:#193764;  
+    --slate:#6f779d;
+    --cream:#faf6ee;     
+    --title:"Cormorant Garamond",serif;
+    --body:"Montserrat",sans-serif;
+}
+body{background:var(--cream);color:var(--ink)}
 body,
 button,
 input,
@@ -46,15 +56,15 @@ h1 svg{display:block;
 .invite{font:400 1.25rem/1.4 var(--title);
     max-width:24rem;
     margin:24px auto 0}
-section{text-align:center;
+main section{text-align:center;
     padding:72px max(24px,calc(50% - 320px))}
 h2{font:400 2.1rem/1.2 var(--title);margin-bottom:24px}
-section p{margin-bottom:18px}
+main section p{margin-bottom:18px}
 .sign{font:300 2rem var(--title);
     text-transform:uppercase}
 .sign span{color:var(--blue)}
-.slate{background:var(--slate);
-    color:#0712af}
+.slate{background:var(--sapphire);
+    color:#fff}
 .big{font:400 2.8rem var(--title)}
 hr{width:60%;
     margin:32px auto;
