@@ -11,11 +11,11 @@ document.body.insertAdjacentHTML("afterbegin", `
     </button>
 
     <section class="links" id="nav-links">
-      <a href="Home.HTML" class="nav-link">TUIS</a>
-      <a href="VENUE.html" class="nav-link">LOKAAL</a>
-      <a href="Contact.HTML" class="nav-link">BESONDERHEDE</a>
-      <a href="FAQ.HTML" class="nav-link">VRAE</a>
-      <a href="RSVP.HTML" class="rsvp-link">RSVP</a>
+      <a href="/homepage/Home.HTML" class="nav-link">TUIS</a>
+      <a href="../VENUE.html" class="nav-link">LOKAAL</a>
+      <a href="../Contact.HTML" class="nav-link">BESONDERHEDE</a>
+      <a href="../FAQ.HTML" class="nav-link">VRAE</a>
+      <a href="../RSVP.HTML" class="rsvp-link">RSVP</a>
     </section>
   </nav>
 `);
