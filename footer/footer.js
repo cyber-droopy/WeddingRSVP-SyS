@@ -1,7 +1,7 @@
 document.body.insertAdjacentHTML("beforeend", `
 <footer class="footer">
     <section class="foot-logo">
-      <a href="/homepage/Home.HTML"><img src="/Media/Icons/iconmain.svg" alt="A&R"></a>
+      <a href="../homepage/Home.HTML"><img src="/Media/Icons/iconmain.svg" alt="A&R"></a>
     </section>
 
     <section class="foot-text">
@@ -11,11 +11,11 @@ document.body.insertAdjacentHTML("beforeend", `
     </section>
 
     <section class="footer-links" id="footer-links">
-      <a href="/homepage/Home.HTML" class="foot-link">TUIS</a>
-      <a href="/VENUE.html" class="foot-link">LOKAAL</a>
-      <a href="/Contact.HTML" class="foot-link">BESONDERHEDE</a>
-      <a href="/FAQ.HTML" class="foot-link">VRAE</a>
-      <a href="/RSVP.HTML" class="foot-rsvp-link">RSVP</a>
+      <a href="../homepage/Home.HTML" class="foot-link">TUIS</a>
+      <a href="../Venue/VENUE.html" class="foot-link">LOKAAL</a>
+      <a href="../Contact/Contact.HTML" class="foot-link">BESONDERHEDE</a>
+      <a href="../Faq/FAQ.HTML" class="foot-link">VRAE</a>
+      <a href="../RSVP/RSVP.HTML" class="foot-rsvp-link">RSVP</a>
     </section>
 
     <p class="foot-text">Abri & Richelle • 2027</p>

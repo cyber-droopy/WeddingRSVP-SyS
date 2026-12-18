@@ -1,7 +1,7 @@
 document.body.insertAdjacentHTML("afterbegin", `
   <nav class="nav">
     <section class="logo">
-      <a href="/homepage/Home.HTML"><img src="../Media/Icons/iconmain.svg" alt="A&R"></a>
+      <a href="../homepage/Home.HTML"><img src="../Media/Icons/iconmain.svg" alt="A&R"></a>
     </section>
 
     <button type="button" class="menu-toggle" aria-label="Maak kieslys oop" aria-expanded="false" aria-controls="nav-links">
@@ -11,15 +11,14 @@ document.body.insertAdjacentHTML("afterbegin", `
     </button>
 
     <section class="links" id="nav-links">
-      <a href="/homepage/Home.HTML" class="nav-link">TUIS</a>
+      <a href="../homepage/Home.HTML" class="nav-link">TUIS</a>
       <a href="../Venue/VENUE.html" class="nav-link">LOKAAL</a>
       <a href="../Contact/Contact.html" class="nav-link">BESONDERHEDE</a>
-      <a href="../FAQ/FAQ.html" class="nav-link">VRAE</a>
+      <a href="../Faq/FAQ.html" class="nav-link">VRAE</a>
       <a href="../RSVP/RSVP.html" class="rsvp-link">RSVP</a>
     </section>
   </nav>
 `);
-/*JS*/
 const nav = document.querySelector(".nav");
 const menuToggle = nav.querySelector(".menu-toggle");
 const mobileQuery = window.matchMedia("(max-width: 768px)");
