@@ -13,8 +13,8 @@ document.body.insertAdjacentHTML("afterbegin", `
     <section class="links" id="nav-links">
       <a href="../homepage/Home.HTML" class="nav-link">TUIS</a>
       <a href="../Venue/VENUE.html" class="nav-link">LOKAAL</a>
-      <a href="../Contact/Contact.html" class="nav-link">BESONDERHEDE</a>
-      <a href="../Faq/FAQ.html" class="nav-link">VRAE</a>
+      <a href="../Contact/Contact.HTML" class="nav-link">BESONDERHEDE</a>
+      <a href="../Faq/FAQ.HTML" class="nav-link">VRAE</a>
       <a href="../RSVP/RSVP.html" class="rsvp-link">RSVP</a>
     </section>
   </nav>
