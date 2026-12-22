@@ -176,8 +176,12 @@ h6 {
     max-width: 640px;
     margin: 3rem auto;
     padding: 0 1.5rem;
-    text-align: center;
-    line-height: 1.8;
+}
+
+.VenueMap img {
+    display: block;
+    width: 100%;
+    height: auto;
 }
     
 a{
@@ -191,9 +195,7 @@ a{
     padding: 0 1.5rem;
     text-align: center;
     line-height: 1.8;
-}
-.VenueMap{
-   margin:auto;
+    font-size: 1.4rem;
 }
 /* ---------- Phones: stack instead of side by side ---------- */
 @media (max-width: 768px) {
