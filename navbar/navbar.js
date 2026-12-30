@@ -1,7 +1,7 @@
 document.body.insertAdjacentHTML("afterbegin", `
   <nav class="nav">
     <section class="logo">
-      <a href="../homepage/Home.HTML"><img src="../Media/Icons/iconmain.svg" alt="A&R"></a>
+      <a href="../homepage/Home.html"><img src="../Media/Icons/iconmain.svg" alt="A&R"></a>
     </section>
 
     <button type="button" class="menu-toggle" aria-label="Maak kieslys oop" aria-expanded="false" aria-controls="nav-links">
@@ -11,10 +11,10 @@ document.body.insertAdjacentHTML("afterbegin", `
     </button>
 
     <section class="links" id="nav-links">
-      <a href="../homepage/Home.HTML" class="nav-link">TUIS</a>
+      <a href="../homepage/Home.html" class="nav-link">TUIS</a>
       <a href="../Venue/VENUE.html" class="nav-link">LOKAAL</a>
-      <a href="../Contact/Contact.HTML" class="nav-link">BESONDERHEDE</a>
-      <a href="../Faq/FAQ.HTML" class="nav-link">VRAE</a>
+      <a href="../Contact/Contact.html" class="nav-link">BESONDERHEDE</a>
+      <a href="../Faq/FAQ.html" class="nav-link">VRAE</a>
       <a href="../RSVP/RSVP.html" class="rsvp-link">RSVP</a>
     </section>
   </nav>
@@ -59,8 +59,10 @@ document.addEventListener("click", event => {
 
 mobileQuery.addEventListener("change", () => setMenu(false));
 
+const clean = path => path.toLowerCase().replace(/\.html$/, "");
+
 nav.querySelectorAll(".links a").forEach(link => {
-    if (link.pathname.toLowerCase() === window.location.pathname.toLowerCase()) {
+    if (clean(link.pathname) === clean(window.location.pathname)) {
         link.classList.add("active");
         link.setAttribute("aria-current", "page");
     }
